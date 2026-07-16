@@ -1,0 +1,270 @@
+/* PlaybackBar — chrome module (prefix: ch-pb) */
+
+.ch-pb {
+  position: relative;
+  z-index: 20;
+  height: 72px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 18px;
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* ---- Transport cluster ---- */
+
+.ch-pb-transport {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.ch-pb-step {
+  color: var(--ink-secondary);
+  border-color: var(--hairline);
+}
+
+.ch-pb-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: var(--r-full);
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(194, 84, 58, 0.3);
+  transition: background var(--t-fast) var(--ease),
+    box-shadow var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+}
+.ch-pb-play:hover {
+  background: #ad4831;
+}
+.ch-pb-play:active {
+  transform: scale(0.96);
+}
+.ch-pb-play.is-playing {
+  background: var(--accent);
+}
+.ch-pb-play.is-playing:hover {
+  background: #ad4831;
+}
+.ch-pb-play-glyph {
+  margin-left: 2px; /* optical centering of the triangle */
+}
+
+/* ---- Scrubber ---- */
+
+.ch-pb-scrub {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 14px 0 12px;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.ch-pb-marks {
+  position: relative;
+  height: 12px;
+  pointer-events: none;
+}
+
+.ch-pb-mark {
+  position: absolute;
+  bottom: 2px;
+  width: 4px;
+  height: 4px;
+  border-radius: var(--r-full);
+  transform: translateX(-50%);
+  opacity: 0.9;
+  pointer-events: auto;
+  transition: transform var(--t-fast) var(--ease), opacity var(--t-fast) var(--ease);
+}
+.ch-pb-mark:hover {
+  transform: translateX(-50%) scale(1.9);
+  opacity: 1;
+}
+
+.ch-pb-crown {
+  position: absolute;
+  bottom: 0;
+  transform: translateX(-50%);
+  color: #b07b00;
+  pointer-events: auto;
+  line-height: 0;
+  transition: color var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+}
+.ch-pb-crown:hover {
+  color: #8a5f00;
+  transform: translateX(-50%) scale(1.25);
+}
+
+.ch-pb-collapse {
+  position: absolute;
+  bottom: 0;
+  transform: translateX(-50%);
+  color: var(--status-critical);
+  pointer-events: auto;
+  line-height: 0;
+  transition: transform var(--t-fast) var(--ease);
+}
+.ch-pb-collapse:hover {
+  transform: translateX(-50%) scale(1.25);
+}
+
+/* Invisible hit halo: grows the tiny markers into comfortable pointer targets
+ * (4px mark -> 16px, 10px crown/collapse -> ~22px). */
+.ch-pb-mark::after,
+.ch-pb-crown::after,
+.ch-pb-collapse::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+}
+
+.ch-pb-track {
+  position: relative;
+  height: 8px;
+  border-radius: var(--r-full);
+  background: var(--surface-3);
+  overflow: visible;
+}
+
+.ch-pb-seg {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: transparent;
+  border-left: 1px solid var(--hairline-strong);
+}
+.ch-pb-seg.is-alt {
+  background: rgba(88, 70, 40, 0.06);
+}
+.ch-pb-seg.is-round-start {
+  border-left-color: rgba(88, 70, 40, 0.45);
+}
+.ch-pb-seg:first-child {
+  border-left: none;
+  border-radius: var(--r-full) 0 0 var(--r-full);
+}
+
+.ch-pb-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: var(--r-full) 0 0 var(--r-full);
+  background: linear-gradient(90deg, var(--accent), #a8462e);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.ch-pb-thumb {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: var(--r-full);
+  transform: translate(-50%, -50%);
+  background: var(--accent);
+  border: 2px solid var(--surface-1);
+  box-shadow:
+    0 0 0 1px rgba(88, 70, 40, 0.25),
+    0 2px 5px rgba(84, 66, 40, 0.3);
+  pointer-events: none;
+  transition: left 180ms var(--ease);
+}
+.ch-pb-scrub.is-dragging .ch-pb-thumb {
+  transition: none;
+}
+.ch-pb-scrub.is-dragging .ch-pb-fill {
+  transition: none;
+}
+
+.ch-pb-tip {
+  position: absolute;
+  bottom: calc(100% - 2px);
+  transform: translateX(-50%);
+  padding: 6px 10px;
+  white-space: nowrap;
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-sm);
+  box-shadow: var(--shadow-panel);
+  font: 500 11.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* ---- Right cluster ---- */
+
+.ch-pb-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: none;
+}
+
+.ch-pb-speeds {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.ch-pb-speed {
+  font-variant-numeric: tabular-nums;
+}
+
+.ch-pb-readout {
+  font: 500 12.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+  min-width: 132px;
+  text-align: right;
+}
+.ch-pb-readout-sep {
+  color: var(--ink-faint);
+}
+
+.ch-pb-kbds {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ---- Responsive ---- */
+
+@media (max-width: 1280px) {
+  .ch-pb-kbds {
+    display: none;
+  }
+  .ch-pb {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 1140px) {
+  .ch-pb-readout {
+    min-width: 0;
+  }
+  .ch-pb-speed {
+    padding: 5px 7px;
+  }
+  .ch-pb-right {
+    gap: 10px;
+  }
+  .ch-pb-transport {
+    gap: 5px;
+  }
+}

@@ -1,0 +1,19 @@
+Pixel art in this directory is the "Ninja Adventure - Asset Pack" by pixel-boy
+and contributors, released under CC0 1.0 Universal (public domain). No
+attribution is legally required; it is credited here anyway.
+
+  Source: https://pixel-boy.itch.io/ninja-adventure-asset-pack
+  GitHub: https://github.com/pixel-boy/NinjaAdventure
+  License: CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/
+
+Files here are re-exported/re-packed subsets of the original pack:
+  field.png      — Backgrounds/Tilesets/TilesetField.png (grass/dirt/sand/snow/
+                   blossom ground fills, each a 3x3 rounded blob + flat swatch)
+  nature.png     — Backgrounds/Tilesets/TilesetNature.png (trees, bushes,
+                   stumps, rocks, flowers, grass tufts)
+  house.png      — Backgrounds/Tilesets/TilesetHouse.png (building facades,
+                   self-contained roof+wall+door+window sprites)
+  villagers.png  — composited from Actor/Character/<Name>/SeparateAnim/
+                   {Walk,Idle}.png for 15 distinct human character variants
+                   (Villager x6, Boy, Woman, OldMan x2, Noble, Hunter, Monk,
+                   Cavegirl, Eskimo)

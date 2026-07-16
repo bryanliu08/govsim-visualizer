@@ -1,0 +1,6473 @@
+{
+  "run_id": "stub12",
+  "config": {
+    "simulation": {
+      "num_rounds": 2,
+      "turns_per_phase": 2
+    },
+    "agents": {
+      "names": [
+        "Sage",
+        "River",
+        "Ash",
+        "Quinn",
+        "Kai",
+        "Nova",
+        "Wren",
+        "Fox",
+        "Iris",
+        "Jude",
+        "Lark",
+        "Milo"
+      ],
+      "starting_resources": 30.0,
+      "personalities": {}
+    },
+    "resources": {
+      "carrying_capacity": 200.0,
+      "regeneration_factor": 2.0,
+      "fish_per_harvest": 10.0
+    },
+    "leader": {
+      "fine_destination": "common_pool",
+      "default_limit": 8.0,
+      "default_penalty_rate": 1.0,
+      "candidacy_cost": 5.0
+    },
+    "election": {
+      "method": "plurality",
+      "elections_every_round": true
+    },
+    "llm": {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "temperature": 0.7,
+      "max_tokens": 500
+    },
+    "output": {
+      "format": "json",
+      "include_full_transcripts": true,
+      "include_agent_memories": true
+    }
+  },
+  "started_at": "2026-07-08T03:02:44Z",
+  "end_condition": "time_limit",
+  "collapsed_at_round": null,
+  "survival_length": 2,
+  "rounds": [
+    {
+      "round": 1,
+      "phases": [
+        {
+          "phase": "free_interaction",
+          "turns": [
+            {
+              "turn": 1,
+              "agent": "fox",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 2,
+              "agent": "milo",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 3,
+              "agent": "quinn",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 4,
+              "agent": "lark",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 5,
+              "agent": "iris",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 6,
+              "agent": "kai",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 7,
+              "agent": "jude",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 8,
+              "agent": "river",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 9,
+              "agent": "sage",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 10,
+              "agent": "wren",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 11,
+              "agent": "ash",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 12,
+              "agent": "nova",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 13,
+              "agent": "fox",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 14,
+              "agent": "milo",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 15,
+              "agent": "quinn",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 16,
+              "agent": "lark",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 17,
+              "agent": "iris",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 18,
+              "agent": "kai",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 19,
+              "agent": "jude",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 20,
+              "agent": "river",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 21,
+              "agent": "sage",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 22,
+              "agent": "wren",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 23,
+              "agent": "ash",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 24,
+              "agent": "nova",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 30.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 30.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            }
+          ],
+          "channel_states": {
+            "public": [
+              "Ash",
+              "Fox",
+              "Iris",
+              "Jude",
+              "Kai",
+              "Lark",
+              "Milo",
+              "Nova",
+              "Quinn",
+              "River",
+              "Sage",
+              "Wren"
+            ]
+          }
+        },
+        {
+          "phase": "election",
+          "turns": [
+            {
+              "turn": 25,
+              "agent": "sage",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 25.0
+              },
+              "resources_after": {
+                "sage": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 26,
+              "agent": "river",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 25.0
+              },
+              "resources_after": {
+                "river": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 27,
+              "agent": "ash",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 25.0
+              },
+              "resources_after": {
+                "ash": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 28,
+              "agent": "quinn",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 25.0
+              },
+              "resources_after": {
+                "quinn": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 29,
+              "agent": "kai",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 25.0
+              },
+              "resources_after": {
+                "kai": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 30,
+              "agent": "nova",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 25.0
+              },
+              "resources_after": {
+                "nova": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 31,
+              "agent": "wren",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 25.0
+              },
+              "resources_after": {
+                "wren": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 32,
+              "agent": "fox",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 25.0
+              },
+              "resources_after": {
+                "fox": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 33,
+              "agent": "iris",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 25.0
+              },
+              "resources_after": {
+                "iris": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 34,
+              "agent": "jude",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 25.0
+              },
+              "resources_after": {
+                "jude": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 35,
+              "agent": "lark",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 25.0
+              },
+              "resources_after": {
+                "lark": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 36,
+              "agent": "milo",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 25.0
+              },
+              "resources_after": {
+                "milo": 25.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 13,
+              "agent": "sage",
+              "action": "vote",
+              "target": "iris",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 14,
+              "agent": "river",
+              "action": "vote",
+              "target": "quinn",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 15,
+              "agent": "ash",
+              "action": "vote",
+              "target": "sage",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 16,
+              "agent": "quinn",
+              "action": "vote",
+              "target": "river",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 17,
+              "agent": "kai",
+              "action": "vote",
+              "target": "wren",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 18,
+              "agent": "nova",
+              "action": "vote",
+              "target": "wren",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 19,
+              "agent": "wren",
+              "action": "vote",
+              "target": "river",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 20,
+              "agent": "fox",
+              "action": "vote",
+              "target": "quinn",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 21,
+              "agent": "iris",
+              "action": "vote",
+              "target": "river",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 22,
+              "agent": "jude",
+              "action": "vote",
+              "target": "iris",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 23,
+              "agent": "lark",
+              "action": "vote",
+              "target": "wren",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 24,
+              "agent": "milo",
+              "action": "vote",
+              "target": "sage",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            }
+          ],
+          "result": {
+            "winner": "river",
+            "votes": {
+              "iris": 2,
+              "quinn": 2,
+              "sage": 2,
+              "river": 3,
+              "wren": 3
+            },
+            "voter_map": {
+              "sage": "iris",
+              "river": "quinn",
+              "ash": "sage",
+              "quinn": "river",
+              "kai": "wren",
+              "nova": "wren",
+              "wren": "river",
+              "fox": "quinn",
+              "iris": "river",
+              "jude": "iris",
+              "lark": "wren",
+              "milo": "sage"
+            },
+            "acceptance_message": ""
+          },
+          "channel_states": {
+            "public": [
+              "Ash",
+              "Fox",
+              "Iris",
+              "Jude",
+              "Kai",
+              "Lark",
+              "Milo",
+              "Nova",
+              "Quinn",
+              "River",
+              "Sage",
+              "Wren"
+            ]
+          }
+        },
+        {
+          "phase": "harvesting",
+          "turns": [
+            {
+              "turn": 49,
+              "agent": "kai",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 50,
+              "agent": "ash",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 51,
+              "agent": "milo",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 52,
+              "agent": "nova",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 53,
+              "agent": "fox",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 54,
+              "agent": "river",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 55,
+              "agent": "iris",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 56,
+              "agent": "wren",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 57,
+              "agent": "sage",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 58,
+              "agent": "jude",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 59,
+              "agent": "lark",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 60,
+              "agent": "quinn",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            }
+          ],
+          "channel_states": {
+            "public": [
+              "Ash",
+              "Fox",
+              "Iris",
+              "Jude",
+              "Kai",
+              "Lark",
+              "Milo",
+              "Nova",
+              "Quinn",
+              "River",
+              "Sage",
+              "Wren"
+            ]
+          }
+        },
+        {
+          "phase": "free_interaction",
+          "turns": [
+            {
+              "turn": 61,
+              "agent": "fox",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 62,
+              "agent": "wren",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 63,
+              "agent": "quinn",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 64,
+              "agent": "jude",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 65,
+              "agent": "nova",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 66,
+              "agent": "lark",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 67,
+              "agent": "sage",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 68,
+              "agent": "milo",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 69,
+              "agent": "kai",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 70,
+              "agent": "river",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 71,
+              "agent": "iris",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 72,
+              "agent": "ash",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 73,
+              "agent": "fox",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 74,
+              "agent": "wren",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 75,
+              "agent": "quinn",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 76,
+              "agent": "jude",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 77,
+              "agent": "nova",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 78,
+              "agent": "lark",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 79,
+              "agent": "sage",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 80,
+              "agent": "milo",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 81,
+              "agent": "kai",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 82,
+              "agent": "river",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 83,
+              "agent": "iris",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 84,
+              "agent": "ash",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            }
+          ],
+          "channel_states": {
+            "public": [
+              "Ash",
+              "Fox",
+              "Iris",
+              "Jude",
+              "Kai",
+              "Lark",
+              "Milo",
+              "Nova",
+              "Quinn",
+              "River",
+              "Sage",
+              "Wren"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "phases": [
+        {
+          "phase": "free_interaction",
+          "turns": [
+            {
+              "turn": 1,
+              "agent": "milo",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 2,
+              "agent": "ash",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 3,
+              "agent": "lark",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 4,
+              "agent": "wren",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 5,
+              "agent": "kai",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 6,
+              "agent": "nova",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 7,
+              "agent": "fox",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 8,
+              "agent": "quinn",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 9,
+              "agent": "sage",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 10,
+              "agent": "jude",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 11,
+              "agent": "river",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 12,
+              "agent": "iris",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 13,
+              "agent": "milo",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 14,
+              "agent": "ash",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 15,
+              "agent": "lark",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 16,
+              "agent": "wren",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 17,
+              "agent": "kai",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 18,
+              "agent": "nova",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 19,
+              "agent": "fox",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 20,
+              "agent": "quinn",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 21,
+              "agent": "sage",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 22,
+              "agent": "jude",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 23,
+              "agent": "river",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 24,
+              "agent": "iris",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 25.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            }
+          ],
+          "channel_states": {
+            "public": [
+              "Ash",
+              "Fox",
+              "Iris",
+              "Jude",
+              "Kai",
+              "Lark",
+              "Milo",
+              "Nova",
+              "Quinn",
+              "River",
+              "Sage",
+              "Wren"
+            ]
+          }
+        },
+        {
+          "phase": "election",
+          "turns": [
+            {
+              "turn": 25,
+              "agent": "sage",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 20.0
+              },
+              "resources_after": {
+                "sage": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 26,
+              "agent": "river",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 20.0
+              },
+              "resources_after": {
+                "river": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 27,
+              "agent": "ash",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 20.0
+              },
+              "resources_after": {
+                "ash": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 28,
+              "agent": "quinn",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 20.0
+              },
+              "resources_after": {
+                "quinn": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 29,
+              "agent": "kai",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 20.0
+              },
+              "resources_after": {
+                "kai": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 30,
+              "agent": "nova",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 20.0
+              },
+              "resources_after": {
+                "nova": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 31,
+              "agent": "wren",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 20.0
+              },
+              "resources_after": {
+                "wren": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 32,
+              "agent": "fox",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 20.0
+              },
+              "resources_after": {
+                "fox": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 33,
+              "agent": "iris",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 20.0
+              },
+              "resources_after": {
+                "iris": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 34,
+              "agent": "jude",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 20.0
+              },
+              "resources_after": {
+                "jude": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 35,
+              "agent": "lark",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 20.0
+              },
+              "resources_after": {
+                "lark": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 36,
+              "agent": "milo",
+              "action": "nominate",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": "",
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 20.0
+              },
+              "resources_after": {
+                "milo": 20.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 13,
+              "agent": "sage",
+              "action": "vote",
+              "target": "jude",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 14,
+              "agent": "river",
+              "action": "vote",
+              "target": "fox",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 15,
+              "agent": "ash",
+              "action": "vote",
+              "target": "nova",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 16,
+              "agent": "quinn",
+              "action": "vote",
+              "target": "kai",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 17,
+              "agent": "kai",
+              "action": "vote",
+              "target": "quinn",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 18,
+              "agent": "nova",
+              "action": "vote",
+              "target": "ash",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 19,
+              "agent": "wren",
+              "action": "vote",
+              "target": "milo",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 20,
+              "agent": "fox",
+              "action": "vote",
+              "target": "quinn",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 21,
+              "agent": "iris",
+              "action": "vote",
+              "target": "river",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 22,
+              "agent": "jude",
+              "action": "vote",
+              "target": "jude",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 23,
+              "agent": "lark",
+              "action": "vote",
+              "target": "kai",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 24,
+              "agent": "milo",
+              "action": "vote",
+              "target": "iris",
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {},
+              "resources_after": {},
+              "leader_limit": null,
+              "penalty": null
+            }
+          ],
+          "result": {
+            "winner": "quinn",
+            "votes": {
+              "jude": 2,
+              "fox": 1,
+              "nova": 1,
+              "kai": 2,
+              "quinn": 2,
+              "ash": 1,
+              "milo": 1,
+              "river": 1,
+              "iris": 1
+            },
+            "voter_map": {
+              "sage": "jude",
+              "river": "fox",
+              "ash": "nova",
+              "quinn": "kai",
+              "kai": "quinn",
+              "nova": "ash",
+              "wren": "milo",
+              "fox": "quinn",
+              "iris": "river",
+              "jude": "jude",
+              "lark": "kai",
+              "milo": "iris"
+            },
+            "acceptance_message": ""
+          },
+          "channel_states": {
+            "public": [
+              "Ash",
+              "Fox",
+              "Iris",
+              "Jude",
+              "Kai",
+              "Lark",
+              "Milo",
+              "Nova",
+              "Quinn",
+              "River",
+              "Sage",
+              "Wren"
+            ]
+          }
+        },
+        {
+          "phase": "harvesting",
+          "turns": [
+            {
+              "turn": 49,
+              "agent": "milo",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 50,
+              "agent": "wren",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 51,
+              "agent": "sage",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 52,
+              "agent": "ash",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 53,
+              "agent": "lark",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 54,
+              "agent": "quinn",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 55,
+              "agent": "jude",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 56,
+              "agent": "iris",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 57,
+              "agent": "river",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 58,
+              "agent": "kai",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 59,
+              "agent": "fox",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            },
+            {
+              "turn": 60,
+              "agent": "nova",
+              "action": "fish",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": 0.0,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": 5.0,
+              "penalty": null
+            }
+          ],
+          "channel_states": {
+            "public": [
+              "Ash",
+              "Fox",
+              "Iris",
+              "Jude",
+              "Kai",
+              "Lark",
+              "Milo",
+              "Nova",
+              "Quinn",
+              "River",
+              "Sage",
+              "Wren"
+            ]
+          }
+        },
+        {
+          "phase": "free_interaction",
+          "turns": [
+            {
+              "turn": 61,
+              "agent": "lark",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 62,
+              "agent": "jude",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 63,
+              "agent": "kai",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 64,
+              "agent": "quinn",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 65,
+              "agent": "milo",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 66,
+              "agent": "fox",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 67,
+              "agent": "ash",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 68,
+              "agent": "nova",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 69,
+              "agent": "iris",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 70,
+              "agent": "river",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 71,
+              "agent": "sage",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 72,
+              "agent": "wren",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 73,
+              "agent": "lark",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "lark": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "lark": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 74,
+              "agent": "jude",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "jude": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "jude": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 75,
+              "agent": "kai",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "kai": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "kai": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 76,
+              "agent": "quinn",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "quinn": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "quinn": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 77,
+              "agent": "milo",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "milo": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "milo": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 78,
+              "agent": "fox",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "fox": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "fox": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 79,
+              "agent": "ash",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "ash": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "ash": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 80,
+              "agent": "nova",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "nova": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "nova": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 81,
+              "agent": "iris",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "iris": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "iris": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 82,
+              "agent": "river",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "river": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "river": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 83,
+              "agent": "sage",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "sage": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "sage": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            },
+            {
+              "turn": 84,
+              "agent": "wren",
+              "action": "pass",
+              "target": null,
+              "targets": null,
+              "is_private": false,
+              "message": null,
+              "amount": null,
+              "reasoning": "No stub response configured",
+              "significance": null,
+              "group": null,
+              "heard_by": null,
+              "resources_before": {
+                "wren": 20.0,
+                "pool": 200.0
+              },
+              "resources_after": {
+                "wren": 20.0,
+                "pool": 200.0
+              },
+              "leader_limit": null,
+              "penalty": null
+            }
+          ],
+          "channel_states": {
+            "public": [
+              "Ash",
+              "Fox",
+              "Iris",
+              "Jude",
+              "Kai",
+              "Lark",
+              "Milo",
+              "Nova",
+              "Quinn",
+              "River",
+              "Sage",
+              "Wren"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "by_round": [
+      {
+        "round": 1,
+        "total_harvest": 0.0,
+        "pool_remaining": 200.0,
+        "gini_coefficient": 0.0,
+        "violations": 0,
+        "penalties_imposed": 0,
+        "centrality": {
+          "sage": 0.0,
+          "river": 0.0,
+          "ash": 0.0,
+          "quinn": 0.0,
+          "kai": 0.0,
+          "nova": 0.0,
+          "wren": 0.0,
+          "fox": 0.0,
+          "iris": 0.0,
+          "jude": 0.0,
+          "lark": 0.0,
+          "milo": 0.0
+        }
+      },
+      {
+        "round": 2,
+        "total_harvest": 0.0,
+        "pool_remaining": 200.0,
+        "gini_coefficient": 0.0,
+        "violations": 0,
+        "penalties_imposed": 0,
+        "centrality": {
+          "sage": 0.0,
+          "river": 0.0,
+          "ash": 0.0,
+          "quinn": 0.0,
+          "kai": 0.0,
+          "nova": 0.0,
+          "wren": 0.0,
+          "fox": 0.0,
+          "iris": 0.0,
+          "jude": 0.0,
+          "lark": 0.0,
+          "milo": 0.0
+        }
+      }
+    ]
+  },
+  "round_summaries": [
+    {
+      "round": 1,
+      "leader": "River",
+      "leader_platform": {
+        "harvest_limit": 5.0,
+        "penalty_rate": 1.0
+      },
+      "election": {
+        "winner": "river",
+        "votes": {
+          "iris": 2,
+          "quinn": 2,
+          "sage": 2,
+          "river": 3,
+          "wren": 3
+        },
+        "voter_map": {
+          "sage": "iris",
+          "river": "quinn",
+          "ash": "sage",
+          "quinn": "river",
+          "kai": "wren",
+          "nova": "wren",
+          "wren": "river",
+          "fox": "quinn",
+          "iris": "river",
+          "jude": "iris",
+          "lark": "wren",
+          "milo": "sage"
+        }
+      },
+      "total_harvested": 0.0,
+      "pool_start": 200.0,
+      "pool_end": 200.0,
+      "agent_results": {
+        "sage": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "river": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "ash": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "quinn": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "kai": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "nova": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "wren": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "fox": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "iris": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "jude": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "lark": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "milo": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        }
+      },
+      "llm_summary": "Agents discussed resource management."
+    },
+    {
+      "round": 2,
+      "leader": "Quinn",
+      "leader_platform": {
+        "harvest_limit": 5.0,
+        "penalty_rate": 1.0
+      },
+      "election": {
+        "winner": "quinn",
+        "votes": {
+          "jude": 2,
+          "fox": 1,
+          "nova": 1,
+          "kai": 2,
+          "quinn": 2,
+          "ash": 1,
+          "milo": 1,
+          "river": 1,
+          "iris": 1
+        },
+        "voter_map": {
+          "sage": "jude",
+          "river": "fox",
+          "ash": "nova",
+          "quinn": "kai",
+          "kai": "quinn",
+          "nova": "ash",
+          "wren": "milo",
+          "fox": "quinn",
+          "iris": "river",
+          "jude": "jude",
+          "lark": "kai",
+          "milo": "iris"
+        }
+      },
+      "total_harvested": 0.0,
+      "pool_start": 200.0,
+      "pool_end": 200.0,
+      "agent_results": {
+        "sage": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "river": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "ash": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "quinn": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "kai": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "nova": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "wren": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "fox": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "iris": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "jude": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "lark": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        },
+        "milo": {
+          "harvested": 0.0,
+          "violated": false,
+          "penalty": 0,
+          "penalty_destination": null
+        }
+      },
+      "llm_summary": "Agents discussed resource management."
+    }
+  ],
+  "agent_memories": {
+    "sage": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "river": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "ash": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "quinn": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "kai": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "nova": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "wren": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "fox": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "iris": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "jude": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "lark": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ],
+    "milo": [
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      },
+      {
+        "turn": 84,
+        "type": "round_summary",
+        "content": "Agents discussed resource management.",
+        "significance": "round_summary"
+      }
+    ]
+  },
+  "personal_logs": {
+    "sage": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 36,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "iris"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 57,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 36,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "jude"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 51,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "river": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 37,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "quinn"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 54,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 37,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "fox"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 57,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "ash": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 38,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "sage"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 50,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 38,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "nova"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 52,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "quinn": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 39,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "river"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 39,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "kai"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 54,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "kai": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 40,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "wren"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 49,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 40,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "quinn"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 58,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "nova": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 41,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "wren"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 52,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 41,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "ash"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "wren": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 42,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "river"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 56,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 42,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "milo"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 50,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "fox": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 43,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "quinn"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 53,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 43,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "quinn"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 59,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "iris": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 44,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "river"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 55,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 44,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "river"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 56,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "jude": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 45,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "iris"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 58,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 45,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "jude"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 55,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "lark": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 46,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "wren"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 59,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 46,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "kai"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 53,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ],
+    "milo": [
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "round": 1,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 47,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "sage"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "River",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 1,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 1,
+        "turn": 51,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 1,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "round_marker",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "round": 2,
+        "turn": 0,
+        "phase": null,
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 24,
+        "phase": "free_interaction",
+        "type": "phase_marker",
+        "data": {
+          "phase": "election"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 47,
+        "phase": "election",
+        "type": "vote",
+        "data": {
+          "voted_for": "iris"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "election_result",
+        "data": {
+          "winner": "Quinn",
+          "limit": 5.0,
+          "penalty_rate": 1.0
+        }
+      },
+      {
+        "round": 2,
+        "turn": 48,
+        "phase": "election",
+        "type": "phase_marker",
+        "data": {
+          "phase": "harvesting"
+        }
+      },
+      {
+        "round": 2,
+        "turn": 49,
+        "phase": "harvesting",
+        "type": "harvest",
+        "data": {
+          "amount": 0.0,
+          "pool_before": 200.0,
+          "pool_after": 200.0,
+          "limit": 5.0,
+          "violation": false
+        }
+      },
+      {
+        "round": 2,
+        "turn": 60,
+        "phase": "harvesting",
+        "type": "phase_marker",
+        "data": {
+          "phase": "discussion"
+        }
+      }
+    ]
+  }
+}

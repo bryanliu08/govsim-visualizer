@@ -1,0 +1,452 @@
+/* TimelineView — round story cards (nv- prefix). */
+
+.nv-tl {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  --nv-gold: #b07b00; /* amber — election marks (mirrors NV_GOLD) */
+  --nv-private: #8b693f; /* hut-brown — private-channel accents (mirrors NV_PRIVATE) */
+  --nv-col: 108px;
+  --nv-gap: 12px;
+}
+
+.nv-tl-col {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.nv-tl-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 2px;
+}
+.nv-tl-title {
+  margin: 0;
+  font: 800 20px/1.2 var(--font-display);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.nv-tl-sub {
+  margin-top: 4px;
+  color: var(--ink-muted);
+  font: 400 12px/1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+/* tick legend */
+.nv-tick-legend {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-wrap: wrap;
+  color: var(--ink-muted);
+  font: 500 10.5px/1 var(--font-ui);
+  padding-bottom: 3px;
+}
+.nv-lg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.nv-lg-swatch {
+  width: 3px;
+  height: 11px;
+  border-radius: 2px;
+  background: var(--ink-secondary);
+  display: inline-block;
+}
+.nv-lg-swatch.nv-lg-private {
+  box-shadow: 0 0 0 1.5px var(--nv-private);
+}
+.nv-lg-swatch.nv-lg-fish {
+  background: var(--water-deep);
+}
+.nv-lg-swatch.nv-lg-violation {
+  background: var(--status-critical);
+}
+.nv-lg-swatch.nv-lg-nominate {
+  background: var(--nv-gold);
+}
+.nv-lg-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--r-full);
+  background: var(--nv-gold);
+  display: inline-block;
+}
+.nv-lg-band {
+  width: 16px;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(139, 105, 63, 0.2); /* hut-brown tint, a step over the lane band */
+  display: inline-block;
+}
+
+/* ---- round card ---- */
+.nv-round-card {
+  padding: 18px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: border-color var(--t-med) var(--ease);
+  /* Off-screen cards skip layout/paint — bounds DOM cost on large sims. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 520px;
+}
+.nv-round-card.nv-current {
+  border-color: rgba(194, 84, 58, 0.45); /* terracotta */
+}
+
+.nv-round-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.nv-round-title {
+  margin: 0;
+  font: 800 17px/1.2 var(--font-display);
+  letter-spacing: -0.005em;
+  color: var(--ink);
+}
+.nv-badges {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.nv-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 500 11.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-secondary);
+  background: var(--surface-2);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-full);
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+.nv-badge.nv-critical {
+  color: var(--status-critical);
+  border-color: rgba(194, 47, 47, 0.35); /* --status-critical */
+  background: rgba(194, 47, 47, 0.07);
+}
+.nv-badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--r-full);
+  flex: none;
+}
+.nv-badge-dot.nv-water {
+  background: var(--water-deep);
+}
+.nv-badge-dot.nv-crit-bg {
+  background: var(--status-critical);
+}
+
+/* ---- phase strip ---- */
+.nv-phase-strip {
+  display: flex;
+  gap: 2px;
+  height: 34px;
+}
+.nv-phase-seg {
+  position: relative;
+  flex-basis: 0;
+  min-width: 72px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+  margin: 0;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-sm);
+  background: var(--surface-2); /* free talk = cream */
+  color: var(--ink-secondary);
+  font: 500 11px/1 var(--font-ui);
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition:
+    background var(--t-fast) var(--ease),
+    border-color var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease);
+}
+.nv-phase-seg:hover {
+  background: var(--surface-3);
+  border-color: var(--hairline-strong);
+  color: var(--ink);
+}
+.nv-phase-seg:active {
+  background: var(--surface-3);
+}
+.nv-phase-seg:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 1px;
+}
+/* the segment the playhead is inside gets a terracotta outline */
+.nv-phase-seg:has(.nv-phase-marker) {
+  border-color: rgba(194, 84, 58, 0.55);
+}
+.nv-phase-seg.nv-harvest-phase {
+  background: #d9edf7; /* soft water-blue tint */
+}
+.nv-phase-seg.nv-harvest-phase:hover {
+  background: #c8e4f2;
+}
+.nv-phase-seg.nv-election-phase {
+  background: #f4e8cf; /* soft amber tint */
+}
+.nv-phase-seg.nv-election-phase:hover {
+  background: #eeddb9;
+}
+.nv-phase-seg.nv-empty-seg {
+  opacity: 0.45;
+  cursor: default;
+  min-width: 46px;
+}
+.nv-phase-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nv-phase-marker {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+/* ---- agent activity lanes ---- */
+.nv-lanes {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+/* Compact lanes above ~12 agents so 19 lanes stay within a sensible card
+   height (the whole timeline scrolls vertically). */
+.nv-lanes--dense {
+  gap: 2px;
+}
+.nv-lanes--dense .nv-lane-track {
+  height: 18px;
+}
+.nv-lanes--dense .nv-tick-mark {
+  height: 9px;
+}
+.nv-lanes--dense .nv-tick.nv-k-vote .nv-tick-mark {
+  height: 6px;
+  width: 6px;
+}
+.nv-lane {
+  display: grid;
+  grid-template-columns: var(--nv-col) 1fr;
+  gap: var(--nv-gap);
+  align-items: center;
+}
+.nv-lane-name {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+.nv-lane-track {
+  position: relative;
+  height: 26px;
+}
+.nv-lane-base {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--grid);
+}
+.nv-lane-band {
+  position: absolute;
+  bottom: 1px;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(139, 105, 63, 0.14); /* soft hut-brown tint */
+  pointer-events: none;
+}
+
+.nv-tick {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 14px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.nv-tick:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+  border-radius: 4px;
+}
+.nv-tick-mark {
+  display: block;
+  width: 3px;
+  height: 12px;
+  border-radius: 2px;
+  transition: transform var(--t-fast) var(--ease);
+}
+.nv-tick:hover .nv-tick-mark {
+  transform: scaleY(1.4) scaleX(1.4);
+}
+.nv-tick.nv-k-talkPrivate .nv-tick-mark {
+  box-shadow: 0 0 0 1.5px var(--nv-private);
+}
+.nv-tick.nv-k-fish .nv-tick-mark {
+  background: var(--water-deep);
+  width: 4px;
+}
+.nv-tick.nv-k-violation .nv-tick-mark {
+  background: var(--status-critical);
+  width: 4px;
+}
+.nv-tick.nv-k-nominate .nv-tick-mark {
+  background: var(--nv-gold);
+}
+.nv-tick.nv-k-vote .nv-tick-mark {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--r-full);
+  background: var(--nv-gold);
+}
+
+.nv-lanes-playhead {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 2px;
+  border-radius: 1px;
+  background: var(--accent);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+/* ---- election line ---- */
+.nv-el-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+}
+.nv-el-winner {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.nv-el-winner .nv-agent-name {
+  font-weight: 600;
+}
+.nv-el-votes {
+  font: 600 12px/1 var(--font-ui);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.nv-el-platform {
+  margin-left: auto;
+  color: var(--ink-muted);
+  font: 400 12px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- harvest summary ---- */
+.nv-harvest {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.nv-sec-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+.nv-sec-meta {
+  margin-left: auto;
+  color: var(--ink-muted);
+  font: 400 12px/1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+.nv-harvest-row {
+  display: grid;
+  grid-template-columns: var(--nv-col) 1fr 54px;
+  gap: var(--nv-gap);
+  align-items: center;
+}
+.nv-harvest-track {
+  position: relative;
+  height: 8px;
+  background: var(--surface-2);
+  border-radius: 0 4px 4px 0;
+  overflow: hidden;
+}
+.nv-harvest-bar {
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  transition: width var(--t-med) var(--ease);
+}
+.nv-harvest-val {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  font: 600 12px/1 var(--font-ui);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.nv-harvest-val.nv-crit-text {
+  color: var(--status-critical);
+}
+.nv-crit-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--r-full);
+  background: var(--status-critical);
+  flex: none;
+}
+
+/* ---- round recap ---- */
+.nv-round-note p {
+  margin: 0;
+  color: var(--ink-secondary);
+  font: 400 12.5px/1.6 var(--font-ui);
+}
+.nv-round-note p.nv-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.nv-more {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 4px 8px;
+  font-size: 11.5px;
+}

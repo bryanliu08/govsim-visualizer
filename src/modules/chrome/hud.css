@@ -1,0 +1,676 @@
+/* HUD + AgentInspector — chrome module (prefix: ch-hud / ch-insp) */
+
+.ch-hud {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+}
+
+/* ---------------- Agent cards (top-left) ---------------- */
+
+.ch-hud-agents {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  /* Fit within the stage, clear of the bottom-left legend (~150px tall). */
+  max-height: calc(100% - 210px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  /* pointer-events inherit :none from .ch-hud so gaps stay click-through;
+     re-enabled only when the stack must scroll (is-scroll). */
+  scrollbar-width: thin;
+  scrollbar-color: var(--hairline-strong) transparent;
+}
+/* When scrolling is needed the container must catch wheel/pointer events. */
+.ch-hud-agents.is-scroll {
+  pointer-events: auto;
+  padding-right: 4px;
+}
+.ch-hud-agents::-webkit-scrollbar {
+  width: 6px;
+}
+.ch-hud-agents::-webkit-scrollbar-thumb {
+  background: var(--hairline-strong);
+  border-radius: 3px;
+}
+.ch-hud-agents::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Condensed layout above ~10 agents — smaller rows, tighter stack. */
+.ch-hud-agents.is-dense {
+  gap: 5px;
+}
+.ch-hud-agents.is-dense .ch-hud-card {
+  padding: 6px 9px;
+  gap: 3px;
+}
+.ch-hud-agents.is-dense .ch-hud-card-name,
+.ch-hud-agents.is-dense .ch-hud-card-fish {
+  font-size: 11.5px;
+}
+.ch-hud-agents.is-dense .ch-hud-card-dot {
+  width: 8px;
+  height: 8px;
+}
+.ch-hud-agents.is-dense .ch-hud-card-lock {
+  margin-left: 15px;
+  padding: 2px 6px;
+  font-size: 9px;
+}
+
+.ch-hud-card {
+  pointer-events: auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  padding: 9px 11px 9px 9px;
+  text-align: left;
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--hairline);
+  border-left: 2px solid transparent;
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-panel);
+  cursor: pointer;
+  transition: border-color var(--t-fast) var(--ease), background var(--t-fast) var(--ease),
+    box-shadow var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+}
+.ch-hud-card:hover {
+  background: var(--surface-2);
+  border-color: var(--hairline-strong);
+  transform: translateX(2px);
+}
+.ch-hud-card:active {
+  transform: translateX(2px) scale(0.99);
+}
+
+.ch-hud-card.is-actor {
+  border-left-color: var(--accent);
+  box-shadow: var(--shadow-panel);
+}
+.ch-hud-card.is-selected {
+  border-color: rgba(194, 84, 58, 0.45);
+  border-left-color: var(--accent);
+  background: var(--accent-dim);
+}
+.ch-hud-card.is-violating {
+  animation: ch-hud-violate 1.3s var(--ease);
+}
+
+@keyframes ch-hud-violate {
+  0%,
+  100% {
+    border-color: var(--hairline);
+    box-shadow: var(--shadow-panel);
+  }
+  12%,
+  55% {
+    border-color: var(--status-critical);
+    border-left-color: var(--status-critical);
+    box-shadow:
+      var(--shadow-panel),
+      0 0 0 1px rgba(194, 47, 47, 0.35);
+  }
+}
+
+.ch-hud-card-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.ch-hud-card-dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: var(--r-full);
+  background: var(--ch-agent);
+  box-shadow: 0 0 0 2px var(--surface-1);
+}
+
+.ch-hud-card-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: 600 12.5px/1.2 var(--font-ui);
+  color: var(--ink);
+}
+
+.ch-hud-card-crown {
+  flex: none;
+  display: inline-flex;
+  color: #b07b00;
+}
+
+.ch-hud-card-fish {
+  flex: none;
+  font: 600 12.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-secondary);
+}
+
+.ch-hud-card-delta {
+  position: absolute;
+  right: 10px;
+  top: -7px;
+  font: 700 11px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+  animation: ch-hud-delta 1.1s var(--ease) both;
+}
+.ch-hud-card-delta.is-up {
+  color: var(--status-good);
+}
+.ch-hud-card-delta.is-down {
+  color: var(--status-critical);
+}
+
+@keyframes ch-hud-delta {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  18% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* Private-channel chip — warm brown "hut badge" tint. */
+.ch-hud-card-lock {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  align-self: flex-start;
+  margin-left: 17px;
+  padding: 3px 8px;
+  font: 600 10px/1 var(--font-ui);
+  letter-spacing: 0.03em;
+  color: #6b4f2a;
+  background: rgba(139, 101, 57, 0.14);
+  border: 1px solid rgba(139, 101, 57, 0.32);
+  border-radius: var(--r-full);
+}
+
+/* ---------------- Right side stack ---------------- */
+
+.ch-hud-side {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+/* Pool gauge */
+
+.ch-hud-pool {
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 14px 11px;
+}
+
+.ch-hud-pool-capsule {
+  position: relative;
+  width: 56px;
+  height: 140px;
+  border-radius: var(--r-full);
+  background: var(--surface-2);
+  border: 1px solid var(--hairline);
+  overflow: hidden;
+}
+
+.ch-hud-pool-fill {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, var(--water-bright), var(--water) 40%, var(--water-deep));
+  color: var(--water-glow); /* drives wave currentColor */
+  transition: height 480ms var(--ease), color var(--t-med) var(--ease);
+}
+.ch-hud-pool.is-warning .ch-hud-pool-fill {
+  background: linear-gradient(180deg, #d99a1f, var(--status-warning) 45%, #8a5f00);
+  color: #f0c368;
+}
+.ch-hud-pool.is-critical .ch-hud-pool-fill {
+  background: linear-gradient(180deg, #d95555, var(--status-critical) 45%, #8f1f1f);
+  color: #f0a3a3;
+}
+.ch-hud-pool.is-collapsed .ch-hud-pool-capsule {
+  background: var(--surface-3);
+  border-color: rgba(194, 47, 47, 0.4);
+}
+
+.ch-hud-pool-wave {
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 200%;
+  height: 7px;
+  opacity: 0.85;
+  animation: ch-hud-wave 4.5s linear infinite;
+  will-change: transform;
+}
+.ch-hud-pool-wave.is-w2 {
+  opacity: 0.4;
+  top: -3px;
+  animation-duration: 7s;
+  animation-direction: reverse;
+}
+
+@keyframes ch-hud-wave {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.ch-hud-pool-pct {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  font: 700 13px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  text-shadow: 0 1px 2px rgba(253, 250, 243, 0.7);
+}
+
+.ch-hud-pool-collapsed {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-90deg);
+  white-space: nowrap;
+  font: 700 10px/1 var(--font-ui);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--status-critical);
+}
+
+.ch-hud-pool-abs {
+  font: 500 11.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-secondary);
+}
+.ch-hud-pool.is-collapsed .ch-hud-pool-abs {
+  color: var(--status-critical);
+}
+
+/* Phase + leader pills */
+
+.ch-hud-phase {
+  pointer-events: auto;
+  padding: 7px 12px;
+  font: 600 11.5px/1 var(--font-ui);
+  letter-spacing: 0.02em;
+  color: var(--ink-secondary);
+  border-radius: var(--r-full);
+  white-space: nowrap;
+  animation: ch-hud-pill-in var(--t-med) var(--ease) both;
+}
+
+@keyframes ch-hud-pill-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ch-hud-leader {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: var(--r-full);
+  white-space: nowrap;
+  animation: ch-hud-pill-in var(--t-med) var(--ease) both;
+}
+.ch-hud-leader.is-empty {
+  font: 500 11.5px/1 var(--font-ui);
+  color: var(--ink-muted);
+}
+.ch-hud-leader-crown {
+  display: inline-flex;
+  color: #b07b00;
+}
+.ch-hud-leader-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--r-full);
+  flex: none;
+}
+.ch-hud-leader-name {
+  font: 600 11.5px/1 var(--font-ui);
+  color: var(--ink);
+}
+.ch-hud-leader-policy {
+  font: 500 11px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+}
+
+/* ---------------- Agent inspector drawer ---------------- */
+
+.ch-insp-scrim {
+  pointer-events: auto;
+  position: absolute;
+  inset: 0;
+  background: rgba(58, 48, 36, 0.18);
+  animation: ch-insp-fade var(--t-med) var(--ease) both;
+}
+
+@keyframes ch-insp-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.ch-insp {
+  pointer-events: auto;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  bottom: 12px;
+  width: 360px;
+  max-width: calc(100% - 24px);
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-1);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-pop);
+  animation: ch-insp-slide var(--t-med) var(--ease) both;
+}
+
+@keyframes ch-insp-slide {
+  from {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.ch-insp-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 12px 14px 16px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.ch-insp-dot {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: var(--r-full);
+  background: var(--ch-agent);
+  /* Darker same-hue outline (glow slot is now a shading step, not a glow). */
+  box-shadow: 0 0 0 1.5px var(--ch-agent-glow);
+}
+
+.ch-insp-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: 600 17px/1.2 var(--font-display);
+  color: var(--ink);
+}
+
+/* Leader badge — muted amber crown tint. */
+.ch-insp-leader {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  font: 600 10px/1 var(--font-ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b07b00;
+  background: rgba(176, 123, 0, 0.12);
+  border: 1px solid rgba(176, 123, 0, 0.35);
+  border-radius: var(--r-full);
+}
+
+.ch-insp-close {
+  flex: none;
+  color: var(--ink-muted);
+}
+
+.ch-insp-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ch-insp-section {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.ch-insp-personality {
+  margin: 0;
+  font: italic 400 12.5px/1.65 var(--font-ui);
+  color: var(--ink-secondary);
+}
+
+/* Stats */
+
+.ch-insp-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.ch-insp-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px;
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+}
+
+.ch-insp-stat-num {
+  font: 600 18px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.ch-insp-stat.is-bad .ch-insp-stat-num {
+  color: var(--status-critical);
+}
+
+.ch-insp-stat-label {
+  font: 500 10px/1.3 var(--font-ui);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+/* Harvest bars */
+
+.ch-insp-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 10px 10px 8px;
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+}
+
+.ch-insp-bar-col {
+  flex: 1;
+  max-width: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.ch-insp-bar-slot {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: 56px;
+}
+
+.ch-insp-bar {
+  width: 100%;
+  border-radius: 3px 3px 0 0;
+  background: var(--ch-agent);
+  opacity: 0.92;
+  transition: opacity var(--t-fast) var(--ease);
+}
+.ch-insp-bar-col:hover .ch-insp-bar {
+  opacity: 1;
+}
+.ch-insp-bar.is-violated {
+  box-shadow: 0 0 0 1.5px var(--status-critical);
+}
+.ch-insp-bar.is-missing {
+  height: 2px;
+  background: var(--surface-3);
+  opacity: 1;
+}
+
+.ch-insp-bar-val {
+  font: 500 10px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-secondary);
+}
+
+.ch-insp-bar-label {
+  font: 500 9.5px/1 var(--font-ui);
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+
+/* Memories */
+
+.ch-insp-mems {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ch-insp-mem {
+  padding: 10px 11px;
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+}
+
+.ch-insp-mem-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.ch-insp-mem-type {
+  font: 600 9.5px/1 var(--font-ui);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--surface-2);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-full);
+  padding: 3px 8px;
+}
+
+.ch-insp-mem-turn {
+  font: 500 10.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-faint);
+}
+
+.ch-insp-mem-body {
+  margin: 0;
+  font: 400 12px/1.6 var(--font-ui);
+  color: var(--ink-secondary);
+}
+.ch-insp-mem-body.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ch-insp-mem-more {
+  margin-top: 5px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font: 500 11px/1 var(--font-ui);
+  color: var(--accent);
+  cursor: pointer;
+  transition: opacity var(--t-fast) var(--ease);
+}
+.ch-insp-mem-more:hover {
+  opacity: 0.8;
+}
+
+/* Empty states */
+
+.ch-insp-empty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px dashed var(--hairline);
+  border-radius: var(--r-md);
+  font: 400 12px/1.4 var(--font-ui);
+  color: var(--ink-muted);
+}

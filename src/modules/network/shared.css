@@ -1,0 +1,83 @@
+/* Shared bits for the network module (nv- prefix): tooltip, tags, empty states. */
+
+.nv-tooltip {
+  position: fixed;
+  z-index: 60;
+  pointer-events: none;
+  padding: 10px 12px;
+  max-width: 280px;
+  /* paper surface comes from the .panel base */
+  font: 400 12px/1.5 var(--font-ui);
+  color: var(--ink-secondary);
+}
+
+.nv-tip-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.nv-tip-turn {
+  margin-left: auto;
+  color: var(--ink-muted);
+  font: 500 10.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+.nv-tip-sep {
+  color: var(--ink-faint);
+  font-weight: 400;
+}
+.nv-tip-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 1.5px 0;
+}
+.nv-tip-row span {
+  color: var(--ink-muted);
+}
+.nv-tip-row b {
+  color: var(--ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.nv-tip-text {
+  color: var(--ink-secondary);
+  overflow-wrap: break-word;
+}
+
+.nv-agent-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.nv-agent-name {
+  font: 500 12px/1.25 var(--font-ui);
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nv-agent-name.nv-unknown {
+  color: var(--ink-faint);
+}
+
+.nv-empty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-muted);
+  font: 400 12px/1.5 var(--font-ui);
+  padding: 4px 0;
+}
+.nv-empty svg {
+  flex: none;
+  color: var(--ink-faint);
+}
+
+.nv-crown-glyph {
+  flex: none;
+}

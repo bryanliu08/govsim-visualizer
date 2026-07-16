@@ -1,0 +1,181 @@
+/* GovSim Visualizer — design tokens (warm paper light theme).
+ *
+ * Vibe: cozy 2D agent-village sim (Generative Agents' Smallville, Stardew).
+ * Warm cream page, white paper cards with soft shadows, friendly rounded
+ * display type. Chart colors come from agentPalette.ts (validated against
+ * --surface-1); chrome/ink roles live here.
+ * Fonts loaded in index.html: "Nunito" (display), "Inter" (UI + charts),
+ * "Pixelify Sans" (wordmark accents only).
+ */
+
+:root {
+  /* Surfaces */
+  --page: #f3ecdd; /* warm cream page plane */
+  --surface-1: #fdfaf3; /* paper cards, chart surface */
+  --surface-2: #f1e9d8; /* raised/hover wash */
+  --surface-3: #e5dac2; /* active chips, thumbs */
+  --glass: rgba(253, 250, 243, 0.92);
+  --glass-heavy: rgba(58, 48, 36, 0.45); /* modal backdrop scrim */
+
+  /* Ink */
+  --ink: #2f2a22;
+  --ink-secondary: #5c5346;
+  --ink-muted: #8a7f6d;
+  --ink-faint: #b5a98f;
+
+  /* Lines */
+  --hairline: rgba(88, 70, 40, 0.16);
+  --hairline-strong: rgba(88, 70, 40, 0.28);
+  --grid: #ece3d0; /* chart gridlines: one step off surface, 1px solid */
+  --axis: #cfc3a8;
+
+  /* Accent (UI chrome only — never a data series): warm terracotta */
+  --accent: #c2543a;
+  --accent-dim: rgba(194, 84, 58, 0.12);
+
+  /* Water / pond ramp (scene + pool gauge share these) */
+  --water-deep: #1c6fa8;
+  --water: #3b9bd1;
+  --water-bright: #6fbfe4;
+  --water-glow: #a8dcf2;
+
+  /* Status (reserved) */
+  --status-good: #0ca30c;
+  --status-warning: #b07b00;
+  --status-serious: #c05621;
+  --status-critical: #c22f2f;
+
+  /* Type */
+  --font-display: 'Nunito', system-ui, sans-serif;
+  --font-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-pixel: 'Pixelify Sans', 'Nunito', sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, 'Cascadia Code', monospace;
+
+  /* Radii / spacing rhythm */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-full: 999px;
+
+  /* Elevation — soft, warm-tinted */
+  --shadow-panel: 0 2px 6px rgba(84, 66, 40, 0.08), 0 8px 24px rgba(84, 66, 40, 0.1);
+  --shadow-pop: 0 4px 12px rgba(84, 66, 40, 0.14), 0 20px 48px rgba(84, 66, 40, 0.18);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 150ms;
+  --t-med: 240ms;
+}
+
+/* ---- Shared primitives ---- */
+
+.panel {
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-panel);
+}
+
+.panel-solid {
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-panel);
+}
+
+.hairline-top { border-top: 1px solid var(--hairline); }
+.hairline-bottom { border-bottom: 1px solid var(--hairline); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font: 600 13px/1 var(--font-ui);
+  color: var(--ink-secondary);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease),
+    border-color var(--t-fast) var(--ease);
+  user-select: none;
+  white-space: nowrap;
+}
+.btn:hover { background: var(--surface-2); color: var(--ink); }
+.btn:active { background: var(--surface-3); }
+.btn.primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 2px 6px rgba(194, 84, 58, 0.3);
+}
+.btn.primary:hover { background: #ad4831; color: #fff; }
+.btn.icon { padding: 8px; }
+.btn:disabled { opacity: 0.4; cursor: default; pointer-events: none; }
+
+/* Chips (filters, tags) */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 600 11.5px/1 var(--font-ui);
+  letter-spacing: 0.02em;
+  color: var(--ink-secondary);
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-full);
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: all var(--t-fast) var(--ease);
+}
+.chip:hover { border-color: var(--hairline-strong); color: var(--ink); }
+.chip.active {
+  background: var(--accent-dim);
+  border-color: rgba(194, 84, 58, 0.4);
+  color: var(--accent);
+}
+
+/* Color swatch dot (agent identity marker — always paired with a name) */
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--r-full);
+  flex: none;
+  box-shadow: 0 0 0 2px var(--surface-1); /* surface ring */
+}
+
+/* Scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--surface-3) transparent;
+}
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb {
+  background: var(--surface-3);
+  border-radius: var(--r-full);
+}
+*::-webkit-scrollbar-track { background: transparent; }
+
+/* Section labels */
+.overline {
+  font: 700 10.5px/1 var(--font-ui);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+/* Keyboard hints */
+.kbd {
+  font: 500 10px/1 var(--font-mono);
+  color: var(--ink-muted);
+  background: var(--surface-2);
+  border: 1px solid var(--hairline);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  padding: 2px 5px;
+}

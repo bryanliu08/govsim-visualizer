@@ -1,0 +1,532 @@
+/* Conversations module (cv-): catalog sidebar + transcript modal. */
+
+/* ============================== Sidebar ============================== */
+
+.cv-sidebar {
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-1);
+  border-left: 1px solid var(--hairline);
+  font-family: var(--font-ui);
+}
+
+.cv-head {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 14px 12px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.cv-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cv-count {
+  font: 600 10.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+  background: var(--surface-2);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-full);
+  padding: 3px 8px;
+}
+
+.cv-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cv-filters .chip {
+  text-transform: capitalize;
+}
+
+.cv-chip-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--r-full);
+  flex: none;
+}
+
+.cv-chip-count {
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+  background: var(--surface-3);
+  border-radius: var(--r-full);
+  padding: 1.5px 5px;
+}
+.chip.active .cv-chip-count {
+  color: var(--accent);
+  background: rgba(194, 84, 58, 0.14);
+}
+
+/* ---- Thread list ---- */
+
+.cv-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cv-card {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-ui);
+  color: inherit;
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  padding: 11px 12px;
+  cursor: pointer;
+  transition:
+    background var(--t-fast) var(--ease),
+    border-color var(--t-fast) var(--ease),
+    box-shadow var(--t-fast) var(--ease),
+    opacity var(--t-med) var(--ease);
+}
+.cv-card:hover {
+  background: var(--surface-2);
+  border-color: var(--hairline-strong);
+}
+.cv-card:active {
+  background: var(--surface-3);
+}
+.cv-card:focus-visible {
+  outline: none;
+  border-color: rgba(194, 84, 58, 0.45);
+}
+
+/* Private channels: warm hut-brown tint (always paired with the lock glyph;
+ * violet is agent slot 5 and must not read as identity). */
+.cv-card.cv-private {
+  border-color: rgba(139, 105, 63, 0.35);
+}
+.cv-card.cv-private:hover {
+  border-color: rgba(139, 105, 63, 0.55);
+}
+
+/* Thread containing the playhead. */
+.cv-card.cv-live {
+  box-shadow: inset 2px 0 0 var(--accent);
+  border-color: rgba(194, 84, 58, 0.3);
+}
+
+/* Threads entirely in the future. */
+.cv-card.cv-future {
+  opacity: 0.55;
+}
+.cv-card.cv-future:hover {
+  opacity: 0.8;
+}
+
+.cv-ident {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.cv-ch-glyph {
+  display: inline-flex;
+  align-items: center;
+  color: var(--ink-muted);
+  flex: none;
+}
+
+.cv-ch-name {
+  font: 600 12.5px/1.2 var(--font-ui);
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.cv-livebadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  flex: none;
+  font: 700 9px/1 var(--font-ui);
+  letter-spacing: 0.12em;
+  color: #fff;
+  background: var(--accent);
+  border-radius: var(--r-full);
+  padding: 3px 7px 3px 6px;
+}
+.cv-livebadge::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: var(--r-full);
+  background: #fff;
+  animation: cv-pulse 1.6s ease-in-out infinite;
+}
+@keyframes cv-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.cv-meta {
+  font: 500 11px/1 var(--font-ui);
+  color: var(--ink-muted);
+}
+
+.cv-parts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+}
+
+.cv-part {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: 500 11px/1 var(--font-ui);
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.cv-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--r-full);
+  flex: none;
+}
+
+.cv-more {
+  font: 500 10.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+}
+
+.cv-preview {
+  font: 400 12px/1.5 var(--font-ui);
+  color: var(--ink-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.cv-cardfoot {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.cv-msgs {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: 500 10.5px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+/* Significance pills (shared with the modal). */
+.cv-pill {
+  display: inline-flex;
+  align-items: center;
+  font: 600 10px/1 var(--font-ui);
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  border: 1px solid;
+  border-radius: var(--r-full);
+  padding: 3px 7px;
+  white-space: nowrap;
+}
+
+/* ---- Empty states ---- */
+
+.cv-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 32px 24px;
+  text-align: center;
+}
+.cv-empty .cv-empty-glyph {
+  color: var(--ink-faint);
+  display: inline-flex;
+}
+.cv-empty-line {
+  font: 500 12.5px/1.5 var(--font-ui);
+  color: var(--ink-muted);
+}
+.cv-empty-sub {
+  font: 400 11.5px/1.5 var(--font-ui);
+  color: var(--ink-faint);
+}
+
+.cv-empty.cv-empty-filter {
+  flex: none;
+  padding: 28px 20px;
+}
+
+/* ============================== Modal ============================== */
+
+.cv-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: var(--glass-heavy);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  animation: cv-fade var(--t-fast) var(--ease);
+}
+@keyframes cv-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.cv-modal {
+  width: min(720px, 100%);
+  max-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: var(--shadow-pop);
+  animation: cv-spring var(--t-med) var(--ease);
+  font-family: var(--font-ui);
+}
+@keyframes cv-spring {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+}
+
+.cv-mhead {
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.cv-mtitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding-right: 44px;
+}
+.cv-mtitle .cv-ch-glyph {
+  color: var(--ink-secondary);
+}
+
+.cv-mname {
+  font: 800 17px/1.2 var(--font-display);
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cv-mmeta {
+  font: 500 12px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+}
+
+.cv-mclose {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+.cv-mrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 10px;
+  /* Participants + labels wrap; cap to a few rows and scroll so a large roster
+     never pushes the transcript body out of the modal. */
+  max-height: 84px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hairline-strong) transparent;
+}
+.cv-mrow::-webkit-scrollbar {
+  width: 6px;
+}
+.cv-mrow::-webkit-scrollbar-thumb {
+  background: var(--hairline-strong);
+  border-radius: 3px;
+}
+.cv-mrow .cv-part {
+  font-size: 11.5px;
+}
+.cv-mrow-gap {
+  flex: 1;
+  min-width: 8px;
+}
+
+/* ---- Transcript body ---- */
+
+.cv-mbody {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px 20px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cv-msg {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 2px 0 2px 10px;
+  border-left: 2px solid transparent;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 48px;
+}
+.cv-msg.cv-cont {
+  margin-top: 5px;
+}
+.cv-msg:first-child {
+  margin-top: 0;
+}
+
+.cv-avatar {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--r-full);
+  flex: none;
+  margin-top: 4px;
+}
+
+.cv-mcontent {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cv-mline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cv-mauthor {
+  font: 600 13px/1.2 var(--font-ui);
+  color: var(--ink);
+}
+
+.cv-mturn {
+  font: 500 11px/1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+}
+
+.cv-mtext {
+  margin: 0;
+  font: 400 14px/1.6 var(--font-ui);
+  color: var(--ink-secondary);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* ---- Reasoning disclosure ---- */
+
+.cv-reason-btn {
+  appearance: none;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: 500 11px/1 var(--font-ui);
+  letter-spacing: 0.02em;
+  color: var(--ink-muted);
+  background: none;
+  border: none;
+  padding: 3px 0;
+  cursor: pointer;
+  transition: color var(--t-fast) var(--ease);
+}
+.cv-reason-btn:hover {
+  color: var(--ink-secondary);
+}
+.cv-reason-btn:active {
+  color: var(--ink);
+}
+.cv-reason-btn svg {
+  transition: transform var(--t-fast) var(--ease);
+}
+.cv-reason-btn.cv-open svg {
+  transform: rotate(90deg);
+}
+
+.cv-reason {
+  margin: 2px 0 0;
+  font: italic 400 12.5px/1.6 var(--font-ui);
+  color: var(--ink-muted);
+  background: var(--surface-2);
+  border-left: 2px solid var(--hairline-strong);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+}
+
+/* ---- Modal footer ---- */
+
+.cv-mfoot {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 20px;
+  border-top: 1px solid var(--hairline);
+}
+
+.cv-heard {
+  flex: 1;
+  min-width: 0;
+  font: 400 11.5px/1.45 var(--font-ui);
+  color: var(--ink-muted);
+}
